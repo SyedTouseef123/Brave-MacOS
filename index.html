@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyBrave — macOS Edition</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="browser">
+    <header class="titlebar">
+      <div class="window-controls">
+        <button class="dot red" aria-label="Close"></button>
+        <button class="dot yellow" aria-label="Minimize"></button>
+        <button class="dot green" aria-label="Fullscreen"></button>
+      </div>
+      <div class="brand">my<span>brave</span></div>
+      <button class="menu-button" id="newTab">＋</button>
+    </header>
+
+    <nav class="tabs" id="tabs">
+      <button class="tab active">✦ New Tab</button>
+    </nav>
+
+    <section class="toolbar">
+      <div class="nav-buttons">
+        <button id="back">‹</button>
+        <button id="forward">›</button>
+        <button id="reload">↻</button>
+      </div>
+      <form id="searchForm" class="address-form">
+        <span>⌕</span>
+        <input id="address" value="Search or enter website name" aria-label="Address bar">
+        <button type="submit">↵</button>
+      </form>
+      <button class="toolbar-icon" id="bookmark">☆</button>
+      <button class="toolbar-icon" id="sidebarToggle">☷</button>
+    </section>
+
+    <main class="workspace">
+      <aside class="sidebar" id="sidebar">
+        <p class="side-label">MY BRAVE</p>
+        <button class="side-item selected">⌂ &nbsp; Home</button>
+        <button class="side-item">☆ &nbsp; Bookmarks</button>
+        <button class="side-item">◷ &nbsp; History</button>
+        <button class="side-item">↓ &nbsp; Downloads</button>
+        <div class="side-bottom">MyBrave Preview · 0.1</div>
+      </aside>
+
+      <section class="home">
+        <div class="hero">
+          <div class="symbol">✦</div>
+          <p class="eyebrow">YOUR BROWSER. YOUR WORLD.</p>
+          <h1>Welcome to <span>MyBrave.</span></h1>
+          <p class="subtitle">A calmer, cleaner way to explore the internet.</p>
+
+          <form class="hero-search" id="heroForm">
+            <span>⌕</span>
+            <input id="heroAddress" placeholder="Search the web or enter a URL..." aria-label="Search the web">
+            <button type="submit">→</button>
+          </form>
+        </div>
+
+        <div class="section-heading">
+          <span>QUICK ACCESS</span>
+          <span class="muted">Your favourite places</span>
+        </div>
+
+        <div class="shortcuts">
+          <button class="shortcut" data-url="https://www.google.com"><span>G</span>Google</button>
+          <button class="shortcut" data-url="https://www.youtube.com"><span>▶</span>YouTube</button>
+          <button class="shortcut" data-url="https://github.com"><span>⌘</span>GitHub</button>
+          <button class="shortcut" data-url="https://www.brave.com"><span>♧</span>Brave</button>
+        </div>
+
+        <footer>MYBRAVE · MACOS EDITION <span>DESIGNED FOR FOCUS</span></footer>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
